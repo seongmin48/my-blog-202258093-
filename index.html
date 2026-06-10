@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>구성민의 데브로그</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --text-color: #1e293b;
+            --card-bg: #ffffff;
+        }
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        .profile-subtitle {
+            font-size: 1.1rem;
+            color: #64748b;
+        }
+        .section {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+        h2 {
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+            margin-top: 0;
+            color: #334155;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+        }
+        li::before {
+            content: '💻';
+            position: absolute;
+            left: 0;
+        }
+        .hobby-list li::before {
+            content: '✨';
+        }
+        .tech-stack {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .tag {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>구성민 (Gu Seong-min)</h1>
+            <p class="profile-subtitle">한신대학교 컴퓨터공학부 | 학번: 202258093</p>
+        </header>
+
+        <div class="section">
+            <h2>👨‍💻 About Me</h2>
+            <p>안녕하세요! 서버 백엔드 개발과 시스템 최적화에 관심이 많은 예비 개발자 구성민입니다. 현재 Node.js를 기반으로 한 웹 서비스 구축과 터미널 환경에서의 스크립트 실행 등 다양한 기술을 탐구하고 있습니다.</p>
+        </div>
+
+        <div class="section">
+            <h2>🛠️ Tech Stack & Environment</h2>
+            <div class="tech-stack">
+                <span class="tag">Node.js</span>
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Git & GitHub</span>
+                <span class="tag">Vercel</span>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.95rem; color: #64748b;">
+                <strong>Workstation:</strong> AMD Ryzen 5 5600 / NVIDIA GeForce RTX 4060
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>🎯 Interests & Hobbies</h2>
+            <ul class="hobby-list">
+                <li><strong>스포츠 & 미디어:</strong> 농구 플레이 및 감상, 흥미로운 스토리의 드라마 정주행</li>
+                <li><strong>게임 & 최적화:</strong> 명조: 워더링 웨이브 (인게임 프레임 및 시스템 최적화 세팅 연구), 메이플랜드 플레이</li>
+                <li><strong>음악 감상:</strong> 요루시카(Yorushika) 밴드 음악 탐구 및 n-buna의 라이브 퍼포먼스 분석</li>
+                <li><strong>크리에이터 준비:</strong> 치지직(Chzzk) 플랫폼에서 '참치'라는 키워드를 활용한 프로페셔널한 방송 기획 중</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🚀 Projects (Coming Soon)</h2>
+            <ul>
+                <li>Node.js 기반 REST API 서버 구축 및 Vercel 배포</li>
+                <li>Discord 봇 개발 및 오디오 라우팅 트러블슈팅 문서화</li>
+                <li>효율적인 게임 환경 세팅 가이드(.ini 파일 설정 및 권한 관리)</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
